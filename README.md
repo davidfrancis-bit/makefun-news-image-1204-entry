@@ -1,25 +1,23 @@
-# News image — 4 December 2026
+# WORLD NEWS — 4 December 2026
 
-[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
-[![rank](https://make.fun/badge/news-image-20261204/davidfrancis-bit/makefun-news-image-1204-entry/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
-[![reward](https://make.fun/badge/news-image-20261204/davidfrancis-bit/makefun-news-image-1204-entry/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![make.fun news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/davidfrancis-bit/makefun-news-image-1204-entry/rank.svg)](https://make.fun/bounty/news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/davidfrancis-bit/makefun-news-image-1204-entry/reward.svg)](https://make.fun/bounty/news-image-20261204)
 
-A program that sums up the world's news of Friday 4 December 2026 in one
-image: a newspaper front page with the day's five biggest stories (Russia
-strikes a Kyiv mall on the third straight day of attacks, India passes the
-women's seats bill, Nvidia's Huang tells the Senate AI chips were smuggled
-to China, Hasina delays her return to Bangladesh, and Gukesh draws Game 7),
-plus two more stories at the foot of the page (Nepal's flood-missing death
-toll, and the M4.0 quake off Los Angeles).
+Entry for the [news-image-20261204](https://make.fun/bounty/news-image-20261204)
+bounty: one image summing up the world news of Friday 4 December 2026.
 
-Run it:
+`main.py` draws the front page itself — masthead, five stories, and two
+also-in-the-news lines — with pure Python standard library only (a byte
+array framebuffer, a struct + zlib PNG writer, and a small 5x7 bitmap
+font). No network, no randomness, no clock: two runs write
+byte-identical PNGs.
 
-```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
-```
+Run it with `python3 main.py`. It writes `entry.png` (1024x1024, under
+1 MiB) to `MAKEFUN_OUTPUT_DIR`, or to the directory holding the script.
 
-`main.py` (Python 3.13, standard library only) copies `entry.png`
-(1024×1024, 135,984 bytes) to the output directory. It runs offline and
-writes the same bytes on every run.
-
-Entry: https://make.fun/bounty/news-image-20261204
+Stories on the page: Russia strikes a Kyiv mall; India passes the
+women's seats bill; Nvidia's Huang tells the US Senate AI chips were
+diverted to China; Hasina delays her return home; Gukesh draws Game 7.
+Also: Nepal declares 3,915 flood-missing people dead, and a M4.0 quake
+off the Los Angeles coast.
